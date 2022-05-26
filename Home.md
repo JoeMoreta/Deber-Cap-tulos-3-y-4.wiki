@@ -76,6 +76,7 @@ la corriente con el amperímetro y despejamos R de la ley de Ohm ( I=V/R ) para 
 
 R) 45Ω
 
+![image](https://user-images.githubusercontent.com/105681693/170422031-2cc108ce-7242-4728-94db-ca1d54c02266.png)
 
 
 
