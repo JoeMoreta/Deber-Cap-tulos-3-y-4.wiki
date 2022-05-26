@@ -89,17 +89,21 @@ R) 45Ω
 
 ## Conclusiones:
 
-- 
-- 
+- Gracias a la ley de Ohm pudimos calcular la corriente, voltaje y resistencias de los circuitos con tener 2 medidas.
+- Con el multímetro podemos medir la corriente , voltaje y resistencia de un circuito para comprobar nuestros cálculos.
+- Pudimos calcular la potencia en nuestro circuito gracias a la ecuación dada. 
+
 ## Recomendaciones:
 
-- 
+- Practicar la ley de ohm en sus 3 variantes para retener nuestro conocimiento.
+- Realizar medidas de circuitos ya sean físicas o en simuladores, para generar memoria muscular.
+- Resolver potencia de circuitos como práctica del conocimiento adquirido.
 
-- 
 ## Bibliografía:
 
-- 
-- 
+- https://www.canva.com/design/DAFBwj2jzN8/rjVX3gkaLBRk7SWrSoNhYw/edit?layoutQuery=mapa+mental
+- https://telcom.jaol.net/impedancia-electrica/
+- file:///C:/Users/EQUIPO/Desktop/Circuitos/5%20Principios%20de%20circuitos%20electricos%20Floyd-protegido.pdf
 
 
 
