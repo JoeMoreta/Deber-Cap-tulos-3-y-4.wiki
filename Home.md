@@ -55,7 +55,6 @@ R) 374(0.1)= 37.4 => I=V/R => I=12/37.4 => I=320.85mA
 
 a) 0.01V   b) 1.65V   c) 16800V   d) 3.52V   e) 0.25V   f) 750000V   g) 8500V   h)3.52mV
 
--------------------------
 
 ![image](https://user-images.githubusercontent.com/105681693/170419637-c68b00ac-706f-4611-b57b-df8e3d29da06.png)
 
@@ -79,13 +78,94 @@ R) 45Ω
 ![image](https://user-images.githubusercontent.com/105681693/170422031-2cc108ce-7242-4728-94db-ca1d54c02266.png)
 
 
-
-
-
 ### Capítulo 4:
 
 ![image](https://user-images.githubusercontent.com/105681693/170414273-35e01b9a-c034-4e5e-8b62-8a41c1df9797.png)
 
+W= P x t => W= 1k x 3600 = 3.6M J
+
+![image](https://user-images.githubusercontent.com/105681693/170498388-8f171f39-528f-4215-a201-f00c2fb1fa19.png)
+
+R) 0.416W
+
+![image](https://user-images.githubusercontent.com/105681693/170498790-ed7a652d-dd39-4406-8661-d58a1208a2d4.png)
+
+a) 1kW   b) 3.750kw   c) 0.160kW   d)50kW
+
+![image](https://user-images.githubusercontent.com/105681693/170503462-66808298-5e87-440a-b6c3-8ef870e62bed.png)
+
+a) 1000mW   b) 400mW   c) 2mW   d) 12.5mW
+
+![image](https://user-images.githubusercontent.com/105681693/170503755-9a8b9364-fe99-469d-9d83-a16da6baa00a.png)
+
+a) 1500W   b) 50000W   c) 0.350W   d) 0.009W
+
+![image](https://user-images.githubusercontent.com/105681693/170511137-bb526135-0e5a-49f7-9b57-5dcf853ef876.png)
+
+R) 300kW/h
+
+![image](https://user-images.githubusercontent.com/105681693/170511659-7cdd1863-2056-4773-a16f-d0a6aa25ed30.png)
+
+R) Deben haber 5A en 21ms.
+
+![image](https://user-images.githubusercontent.com/105681693/170512661-8cfd8289-bd16-4383-a084-cc300aeb3310.png)
+
+R) 0.0165 W
+
+![image](https://user-images.githubusercontent.com/105681693/170512896-91e31f2a-851f-403a-9b0a-9d569a7af330.png)
+
+R) 1175  W
+
+![image](https://user-images.githubusercontent.com/105681693/170513103-48032f2f-1d8d-413d-b85e-3b10e7c3437a.png)
+
+R) 5.29 W
+
+![image](https://user-images.githubusercontent.com/105681693/170513215-011aaa82-3618-4891-8bb2-7436004dce6b.png)
+
+R) 25Ω
+
+![image](https://user-images.githubusercontent.com/105681693/170513372-b27779d2-0159-4355-9627-d562ec60ce74.png)
+
+R) 0.68W
+
+![image](https://user-images.githubusercontent.com/105681693/170513833-a9b796d9-e723-4bca-b800-54a3024d8b57.png)
+
+![image](https://user-images.githubusercontent.com/105681693/170513891-8d1b9220-0b3b-4b54-879e-80959b84f29d.png)
+
+90h 60min/1h x 60s/1min=324000s
+90h=324000s
+I=1.25/10
+I=0.125 A
+
+I=Q/t
+0.125=Q/324000
+Q=0.125x324000
+Q=40500 C
+
+V=W/Q
+1.25=W/40500
+W=50625W
+
+P=W/t
+P=50625/324000
+P=0.156
+P=156 mW
+
+![image](https://user-images.githubusercontent.com/105681693/170514093-cde724d0-3fae-4d43-a675-bfe39c6b4f4f.png)
+
+R) 36 Ah
+
+![image](https://user-images.githubusercontent.com/105681693/170514221-b25325ed-c55c-4fd7-a066-904d244cb7da.png)
+
+R) 0.013 A
+
+![image](https://user-images.githubusercontent.com/105681693/170514327-69556a34-4a3d-4576-a6b4-d3e6f792d8a4.png)
+
+Eficiencia=  Psalida/Pentrada
+(85%)/(100%)=Psalida/Pentrada
+
+Psalida=0.85x 5							
+Psalida=4.25 W
 
 ## Conclusiones:
 
